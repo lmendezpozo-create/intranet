@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "build:static": "node_modules\\@esbuild\\win32-x64\\esbuild.exe src\\js\\app.js --bundle --format=iife --target=es2018 --outfile=src\\js\\app.bundle.js",
     "preview": "vite preview"
   },
   "dependencies": {
